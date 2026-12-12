@@ -1,8 +1,8 @@
 {
   "AAPL": {
     "company": "Apple Inc.",
-    "filing_date": "2025-10-31",
-    "accession_number": "0000320193-25-000079",
+    "filing_date": "2026-11-03",
+    "accession_number": "0000320193-26-000026",
     "form": "10-K"
   },
   "MSFT": {
@@ -55,8 +55,8 @@
   },
   "V": {
     "company": "VISA INC.",
-    "filing_date": "2025-11-06",
-    "accession_number": "0001403161-25-000089",
+    "filing_date": "2026-11-05",
+    "accession_number": "0001403161-26-000134",
     "form": "10-K"
   },
   "WMT": {
@@ -115,8 +115,8 @@
   },
   "DIS": {
     "company": "Walt Disney Co",
-    "filing_date": "2025-11-13",
-    "accession_number": "0001744489-25-000155",
+    "filing_date": "2026-11-17",
+    "accession_number": "0001744489-26-000066",
     "form": "10-K"
   }
 }
